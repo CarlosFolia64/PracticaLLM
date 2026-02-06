@@ -1,0 +1,54 @@
+# =========================
+# Python / Jupyter
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# =========================
+# Entornos virtuales
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# Hugging Face / Transformers
+# =========================
+.cache/
+huggingface/
+hf_cache/
+*.lock
+
+# =========================
+# Modelos y checkpoints (NO subir)
+# =========================
+models/
+checkpoints/
+outputs/
+runs/
+
+# =========================
+# Datos generados
+# =========================
+data/processed/
+data/raw/
+*.jsonl
+*.csv
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Sistema
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Colab temporales
+# =========================
+content/
